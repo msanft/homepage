@@ -14,21 +14,21 @@
     "test": "playwright test"
   },
   "dependencies": {
-    "marked": "^18.4.1",
+    "marked": "^18.4.2",
     "marked-footnote": "^1.4.0",
     "marked-gfm-heading-id": "^4.1.5",
     "smol-toml": "^1.9.1"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@sveltejs/adapter-static": "^4.0.1",
-    "@sveltejs/kit": "^3.5.2",
+    "@sveltejs/kit": "^3.5.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
-    "@types/node": "^26.6.11",
-    "svelte": "^5.60.2",
-    "svelte-check": "^4.7.9",
+    "@types/node": "^26.6.12",
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
     "typescript": "^6.0.2",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   },
   "packageManager": "pnpm@10.18.3",
   "engines": {
