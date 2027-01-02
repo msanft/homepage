@@ -17,6 +17,7 @@ export async function entries() {
   return (await listAssets()).map(({ slug, asset }) => ({ slug, asset }));
 }
 
+/** @param {import('./$types').RequestEvent} event */
 export async function GET({ params }) {
   const body = await readAsset(params.slug, params.asset);
   if (!body) error(404, 'Asset not found');

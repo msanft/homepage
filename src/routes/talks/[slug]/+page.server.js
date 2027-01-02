@@ -5,6 +5,7 @@ export async function entries() {
   return (await listDocuments('talks')).map(({ slug }) => ({ slug }));
 }
 
+/** @param {import('./$types').PageServerLoadEvent} event */
 export async function load({ params }) {
   const talk = await readDocument('talks', params.slug);
   if (!talk) error(404, 'Talk not found');
